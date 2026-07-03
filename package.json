@@ -1,0 +1,8 @@
+{
+  "name": "zkauction-root",
+  "private": true,
+  "scripts": {
+    "build:witness": "node scripts/build-witness.ts",
+    "test": "echo \"Root test script: delegating to web lint...\" && npm --prefix web run lint"
+  }
+}

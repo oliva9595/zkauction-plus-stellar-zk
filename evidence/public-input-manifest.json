@@ -1,0 +1,35 @@
+{
+  "feature": "zkAuction++ Private RWA Procurement Auction",
+  "proofStatement": "The prover knows openings for the committed bids; the selected winner and clearing price are correct for first-price or second-price mode; reserve and escrow constraints are satisfied.",
+  "privateWitness": [
+    "bid amounts",
+    "bidder salts",
+    "opening witnesses",
+    "losing bid values"
+  ],
+  "publicInputs": [
+    "auction id",
+    "seller",
+    "asset id",
+    "token id",
+    "commitments",
+    "reserve price",
+    "pricing mode",
+    "winner index",
+    "clearing price"
+  ],
+  "verifierBoundary": [
+    "The circuit emits public inputs in a deterministic order documented by the implementation.",
+    "The Soroban verifier or infrastructure contract reconstructs public inputs from contract state wherever possible.",
+    "User-provided public inputs are treated as untrusted unless recomputed or matched against stored state.",
+    "The contract writes acceptance state only after proof verification and replay checks pass."
+  ],
+  "mutationMatrix": [
+    "Wrong verifier domain MUST fail.",
+    "Wrong root, commitment, or policy identifier MUST fail.",
+    "Wrong nullifier, scope, claim id, settlement id, or receipt id MUST fail.",
+    "Wrong asset, recipient, amount commitment, proposal, auction, or campaign identifier MUST fail when applicable.",
+    "Replay against already-used state MUST fail.",
+    "Stale oracle key, stale policy, stale association set, stale root, or stale approval set MUST fail when applicable."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "bids": ["50", "90", "70", "0", "0", "0", "0", "0"],
+  "blindings": ["1", "2", "3", "0", "0", "0", "0", "0"],
+  "active": [true, true, true, false, false, false, false, false],
+  "auctionId": "0x01",
+  "seller": "0x02",
+  "tokenId": "0x03",
+  "commitments": [
+    "0x2aa1398e6507e38c35deddfc3d2862ca905aa56147b8d36074391a18e6c34c2b",
+    "0x029bb2789d5f71d5fc7fed88cb43563bd14feca725c6421c276a87c07d8f27a3",
+    "0x28bba84e5fb3daea33a040cf6f46cd98f6a34a57d9d2ba57dba7703887b5e835",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "reservePrice": "10",
+  "secondPrice": true
+}

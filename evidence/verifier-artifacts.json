@@ -1,0 +1,24 @@
+{
+  "toolchain": {
+    "noir": "1.0.0-beta.9",
+    "barretenberg": "0.87.0",
+    "proofSystem": "UltraHonk"
+  },
+  "verificationKey": {
+    "path": "circuits/auction_settle/target/vk",
+    "bytes": 1760,
+    "sha256": "a552b981a1b0fc1dedf7b47b0932c6f2d54fea96245ad8f5c75e0cd3515f0539"
+  },
+  "testnetProof": {
+    "path": "circuits/auction_settle/target/proof_testnet/proof",
+    "bytes": 14592,
+    "sha256": "c9fb7f385bf67712da6604ec37eaba71c88be4da5d69a214122f19dadae21758"
+  },
+  "testnetPublicInputs": {
+    "path": "circuits/auction_settle/target/proof_testnet/public_inputs",
+    "bytes": 480,
+    "sha256": "31812dfed485f8433313b646c17eab6c7f80c56e9e0872335d940702119d6aaf"
+  },
+  "contractId": "CCSUFIHBM54EHMTFCWW67UOTP2LK7AWOOUTQ6TLYI3R72MWCDVZWFXAE",
+  "settlementTransaction": "87ea8cb730f3b96df3b5ddfc41b701b4ae3bbb4733f7bf0dd11adb8926be2b21"
+}

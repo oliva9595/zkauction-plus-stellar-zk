@@ -1,0 +1,11 @@
+active = ["", "", "", "", "", "", "", ""]
+auction_id = ""
+bids = ["", "", "", "", "", "", "", ""]
+blindings = ["", "", "", "", "", "", "", ""]
+buyer = ""
+clearing_price = ""
+commitments = ["", "", "", "", "", "", "", ""]
+reserve_max_price = ""
+second_price = ""
+token_id = ""
+winner_index = ""

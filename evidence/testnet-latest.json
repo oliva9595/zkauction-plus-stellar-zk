@@ -1,0 +1,72 @@
+{
+  "project": "zkAuction++ Private RWA Procurement Auction",
+  "status": "pass_real_proof_verifier",
+  "network": "testnet",
+  "network_passphrase": "Test SDF Network ; September 2015",
+  "rpc_url": "https://soroban-testnet.stellar.org",
+  "sourceAlias": "zkauction-real-1783013778",
+  "sourceAddress": "GAD2RVSOPC2UQ5OFANL3QUQMISN2AQ7YFEDYR5QXFQFFD2LUYNCTC73X",
+  "contractId": "CCSUFIHBM54EHMTFCWW67UOTP2LK7AWOOUTQ6TLYI3R72MWCDVZWFXAE",
+  "tokenContractId": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "auctionId": 1,
+  "negativeAuctionId": 2,
+  "transactionHashes": [
+    "ba4983035ba4fe10269ebf310ab27fbe7a5176f8f2ffc00cf2b4397164ef5f44",
+    "1558041e519917a0f25312498d0c99464a061ceb400a1e49a411a7f8b4e78fda",
+    "d3f8b21ad238f156a651a7a976d3ed8fa830cec9e3fcde6590ea08cf17100702",
+    "15a8ef9bffce8cbbb0fb0db532b20c78437592caa0beae6f6f844a861d23cf70",
+    "c704ba4e19b46afcf63e9223bb5d63ef8a64958e4e1ff2ee5f2ecd3e2698a57e",
+    "e8f2a139318c81fecbc246266f9fd74debbbe6c8b73a1bf12b4174522a4b981f",
+    "87ea8cb730f3b96df3b5ddfc41b701b4ae3bbb4733f7bf0dd11adb8926be2b21",
+    "bb472d519f91c73729b283cc8e39b446c217b4e11d03e64f71e94d42e36b72f1",
+    "c8b66f9c6d565259504e0ad99714893bf3fda180d25d8386b0498dd3eb18c2c2"
+  ],
+  "transactions": {
+    "deploy": "ba4983035ba4fe10269ebf310ab27fbe7a5176f8f2ffc00cf2b4397164ef5f44",
+    "createAuction": "1558041e519917a0f25312498d0c99464a061ceb400a1e49a411a7f8b4e78fda",
+    "commitBid1": "d3f8b21ad238f156a651a7a976d3ed8fa830cec9e3fcde6590ea08cf17100702",
+    "commitBid2": "15a8ef9bffce8cbbb0fb0db532b20c78437592caa0beae6f6f844a861d23cf70",
+    "commitBid3": "c704ba4e19b46afcf63e9223bb5d63ef8a64958e4e1ff2ee5f2ecd3e2698a57e",
+    "closeCommitPhase": "e8f2a139318c81fecbc246266f9fd74debbbe6c8b73a1bf12b4174522a4b981f",
+    "settleRealProof": "87ea8cb730f3b96df3b5ddfc41b701b4ae3bbb4733f7bf0dd11adb8926be2b21",
+    "invalidProofCreateAuction": "bb472d519f91c73729b283cc8e39b446c217b4e11d03e64f71e94d42e36b72f1",
+    "invalidProofCloseAuction": "c8b66f9c6d565259504e0ad99714893bf3fda180d25d8386b0498dd3eb18c2c2"
+  },
+  "proofHash": "c9fb7f385bf67712da6604ec37eaba71c88be4da5d69a214122f19dadae21758",
+  "verifyingKeyHash": "a552b981a1b0fc1dedf7b47b0932c6f2d54fea96245ad8f5c75e0cd3515f0539",
+  "publicInputsHash": "31812dfed485f8433313b646c17eab6c7f80c56e9e0872335d940702119d6aaf",
+  "artifactSizes": {
+    "verificationKeyBytes": 1760,
+    "proofBytes": 14592,
+    "publicInputsBytes": 480
+  },
+  "publicInputManifest": "evidence/public-input-manifest.json",
+  "acceptedFlow": "A real UltraHonk proof was accepted by the deployed Soroban verifier and settled auction 1.",
+  "rejectedFlows": [
+    "A replay of the accepted raw proof was rejected during testnet simulation with Error(Contract, #8).",
+    "A 32-byte invalid proof against closed auction 2 was rejected during testnet simulation with Error(Contract, #11)."
+  ],
+  "finalState": {
+    "status": "Settled",
+    "winner": "GAJZHYKTXIKF4DGBTWXEL7UMKTPV7DJ2PGNZ6QYRBDODLD7FQKMCHKJE",
+    "clearingPrice": 70,
+    "bidderCount": 3,
+    "contractTokenBalance": "0"
+  },
+  "privacyBoundary": "Bid amounts, salts, and openings remain private witness data; commitments, auction parameters, winner index, clearing price, proof hash, and settlement state are public.",
+  "trustedActors": [
+    "The operator supplies private openings to the local prover.",
+    "Stellar testnet and the deployed Soroban verifier execute the acceptance boundary."
+  ],
+  "mockedComponents": [],
+  "historicalMockLifecycle": {
+    "countedAsProofBackedEvidence": false,
+    "contractId": "CBYUVOHBD7IXDYM55HY5AGZEMFZ632OQXVX73XX3647MRATXGROBPYCH",
+    "settleTransaction": "751575acbccbe658d766e7465c6fdb74dd989730bbc5007cdf5b1a7b5dd57ae8"
+  },
+  "previousRealVerifierLifecycle": {
+    "countedAsLatestEvidence": false,
+    "contractId": "CAAQM45VFSLFXNHZKLTVY2UQYWEBUV6MUFMOQOOHRDZRAZUGU7Y55IPK",
+    "settleTransaction": "33e96cae31af11b0fb0a4510393334cc97a632b203f249a0d7a8b46810022233"
+  }
+}

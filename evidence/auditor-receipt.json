@@ -1,0 +1,25 @@
+{
+  "network": "Stellar Testnet",
+  "contract_id": "CCSUFIHBM54EHMTFCWW67UOTP2LK7AWOOUTQ6TLYI3R72MWCDVZWFXAE",
+  "auction_id": 1,
+  "proof_hash": "c9fb7f385bf67712da6604ec37eaba71c88be4da5d69a214122f19dadae21758",
+  "vk_hash": "a552b981a1b0fc1dedf7b47b0932c6f2d54fea96245ad8f5c75e0cd3515f0539",
+  "public_inputs_hash": "31812dfed485f8433313b646c17eab6c7f80c56e9e0872335d940702119d6aaf",
+  "final_state": {
+    "status": "Settled",
+    "clearing_price": 70,
+    "winner": "GAJZHYKTXIKF4DGBTWXEL7UMKTPV7DJ2PGNZ6QYRBDODLD7FQKMCHKJE",
+    "contract_token_balance": "0"
+  },
+  "tx_hashes": {
+    "deploy": "ba4983035ba4fe10269ebf310ab27fbe7a5176f8f2ffc00cf2b4397164ef5f44",
+    "create": "1558041e519917a0f25312498d0c99464a061ceb400a1e49a411a7f8b4e78fda",
+    "settle": "87ea8cb730f3b96df3b5ddfc41b701b4ae3bbb4733f7bf0dd11adb8926be2b21",
+    "invalid_proof_create": "bb472d519f91c73729b283cc8e39b446c217b4e11d03e64f71e94d42e36b72f1",
+    "invalid_proof_close": "c8b66f9c6d565259504e0ad99714893bf3fda180d25d8386b0498dd3eb18c2c2"
+  },
+  "negative_evidence": {
+    "invalid_proof": "Error(Contract, #11)",
+    "replay": "Error(Contract, #8)"
+  }
+}

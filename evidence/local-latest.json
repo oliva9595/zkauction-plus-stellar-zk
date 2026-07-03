@@ -1,0 +1,9 @@
+{
+  "auction_id": 1,
+  "status": "Settled",
+  "winner": "GB3GWNT5ILVYVA5TNSALZY774TFVDQBQG2JTTPGQV6UBMYXGGVDHHN2W",
+  "clearing_price": 70,
+  "test_create_and_commit": "Passed",
+  "test_close_and_settle": "Passed",
+  "test_public_inputs_reconstruction": "Passed"
+}
